@@ -56,9 +56,10 @@ TODO: reprendre celles de l'épisode d'avant
 
 ## Nous contacter
 
+Retrouvez nous sur <https://lescastcodeurs.com/>  
 Soutenez Les Cast Codeurs sur Patreon <https://www.patreon.com/LesCastCodeurs>  
 [Faire un crowdcast ou une crowdquestion](https://lescastcodeurs.com/crowdcasting/)  
 Contactez-nous via twitter <https://twitter.com/lescastcodeurs>  
 sur le groupe Google <https://groups.google.com/group/lescastcodeurs>  
-ou sur le site web <https://lescastcodeurs.com/>
+
 <!-- vim: set spelllang=fr : -->
