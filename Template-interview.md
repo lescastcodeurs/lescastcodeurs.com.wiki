@@ -47,11 +47,13 @@ C’est important de plonger et de satisfaire votre curiosité
 
 ### La communauté, le futur
 
+
 ## Nous contacter
 
-Retrouvez nous sur <https://lescastcodeurs.com/>  
-Soutenez Les Cast Codeurs sur Patreon <https://www.patreon.com/LesCastCodeurs>  
-[Faire un crowdcast ou une crowdquestion](https://lescastcodeurs.com/crowdcasting/)  
+Pour réagir à cet épisode, venez discuter sur le groupe Google <https://groups.google.com/group/lescastcodeurs>  
+  
 Contactez-nous via twitter <https://twitter.com/lescastcodeurs>  
-sur le groupe Google <https://groups.google.com/group/lescastcodeurs>  
+[Faire un crowdcast ou une crowdquestion](https://lescastcodeurs.com/crowdcasting/)  
+Soutenez Les Cast Codeurs sur Patreon <https://www.patreon.com/LesCastCodeurs>  
+Tous les épisodes et toutes les infos sur <https://lescastcodeurs.com/>  
 <!-- vim: set spelllang=fr : -->
