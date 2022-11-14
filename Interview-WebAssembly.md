@@ -33,49 +33,53 @@ portable binary code / bytecode
 software interface
 
 Cas d’utilisation originel
-Ca vient de qui, sponsorisé apr qui?
+Ca vient de qui, sponsorisé par qui?
 
 Les cas d’utilisation ?
 
 ### La techno en concepts
 
 La compétition
-Comme la CLR ou la JVM?
+Comme la CLR ou la JVM ?
 
-Interprété, JIT, AOT?
+Interprété, JIT, AOT ?
+
+Aussi rapide que du code natif ?
 
 Stack machine 
 
 Isolation
 
-WASI System Interface
-c’est le SDK?
+WASI System Interface, c'est comme ça qu'on sort de la sandbox ?
+
+Quid de l'interopérabilité des langages qui compilent vers WASM ?
+Il n'y a même pas de type string dans WASM ?
 
 ### Comment on l’utilise en pratique pour un dev
 
 Quels langages supportés
-les plus natures?
-Je peux faire tourner JavaScrit en WASM?
+les plus matures ?
+Je peux faire tourner JavaScript en WASM ?
 
-Quels sont les implémentations de WASM
+Quelles sont les implémentations et runtime de WASM ?
 
-comment je prends du code Rust et le compile en wAM, et pourquoi?
+Comment je prends du code Rust et le compile en WASM, et pourquoi ?
 
-Kesako: wat? wasm? 
+Kesako : WAT ? WASM ? WASI ? Il y a d'autres acronymes qu'on a oubliés ?
 
-Le cas Envoy:
+Le cas Envoy :
 - plugins C++ 
 - * ou WASM
-	- dans le meme process?
+	- dans le même process? 
 
-Ca veut dire qu’on peut faire une appli multi language?
-Quel est le modele d’interaction objet
+Ca veut dire qu’on peut faire une appli multi language ?
+Quel est le modele d’interaction objet ?
 
 SIMD
 
 ### Sous le capot
 
-Quid des langages à garbage collection comme Java ou Go: il parait que c’est pas top top.
+Quid des langages à garbage collection comme Java ou Go : il parait que c’est pas top top.
 
 Multi thread
 
@@ -84,15 +88,15 @@ Quid des interior natives (e.g. Ruby et les libs C?
 L’interaction avec le navigateur
 DOM etc
 
-Comment la sécurité / l’isolation est implementée
+Comment la sécurité / l’isolation est implémentée
 sandboxing
 
-WASM sur Intel,. sur ARM?
+WASM sur Intel, sur ARM?
 
 ### La communauté, le futur
 
-Alors futur brillant?
-Le next betamax? ;P
+Alors futur brillant ?
+Le next betamax ? ;P
 
 ## Nous contacter
 
