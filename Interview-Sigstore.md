@@ -52,7 +52,7 @@ Et un sha256 c'est pas suffisant?
 
 On a deux technos
 
-### PGP
+#### PGP
 
 Ca vient d'où et de quand ?  
 Comment cela marche (etapes concretes devant l'ordi) ?  
@@ -69,7 +69,7 @@ Hors maven central et dans maven central ?
 
 Les points faibles c'est quoi ?
 
-### Sigstore
+#### Sigstore
 
 Ca vient d'où et de quand ? 
 
@@ -82,7 +82,7 @@ Ils ont quoi ?
 
 (Cela s'integre comment dans maven, gradle et maven central ?   -> peut etre apres)
 
-### Sous le capot
+### Sous le capot de Sigstore
 
 Quels sont les composants
 
@@ -133,7 +133,7 @@ Ledger technology
 Solution finale complete a ton avis ou un bonne etape intermediaire ?  
 Comment ils font dans les mondes javascript, python etc, quel est l’état d’avancement?  
 
-### Le consommateur
+#### Le consommateur
 
 Comment je valide cela  
 
