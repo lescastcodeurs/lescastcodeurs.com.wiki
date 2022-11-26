@@ -149,6 +149,7 @@ Le lien avec le signature
 
 Comment tu vois la suite ? 
 Il y a de concurrents ?  
+Des choses quoi complémentent ?
 
 ## Nous contacter
 
