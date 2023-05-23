@@ -14,7 +14,7 @@ Enregistré le 23 mai 2023
 
 Téléchargement de l'épisode [LesCastCodeurs-Episode-999.mp3](https://traffic.libsyn.com/lescastcodeurs/LesCastCodeurs-Episode-999.mp3)
 
-## Google I/O 2023
+### Google I/O 2023
 
 Site web : [https://io.google/2023/](https://io.google/2023/)
 
@@ -33,12 +33,12 @@ Seulement 2000 personnes sur place, un chat et un jeu en ligne pour assister à 
 Jeu en ligne I/O Flip créé avec Flutter, Dart, Firebase, et Cloud Run, et tous les assets graphiques générés par Generative AI [https://blog.google/technology/ai/google-card-game-io-flip-ai/](https://blog.google/technology/ai/google-card-game-io-flip-ai/)
 
 
-## Des Pixels plein les yeux !
+### Des Pixels plein les yeux !
 
 Des détails sur le design des nouveaux appareils : [https://blog.google/products/pixel/google-pixel-fold-tablet-7a-design/](https://blog.google/products/pixel/google-pixel-fold-tablet-7a-design/)
 
 
-### Pixel Fold
+##### Pixel Fold
 
 Article : [https://blog.google/products/pixel/google-pixel-fold/](https://blog.google/products/pixel/google-pixel-fold/)
 
@@ -49,7 +49,7 @@ Article : [https://blog.google/products/pixel/google-pixel-fold/](https://blog.g
 * Par contre… pas disponible en France, et tout de même presque 1900€ !
 
 
-### Pixel Tablet
+#### Pixel Tablet
 
 Article : [https://blog.google/products/pixel/google-pixel-tablet/](https://blog.google/products/pixel/google-pixel-tablet/)
 
@@ -60,7 +60,7 @@ Article : [https://blog.google/products/pixel/google-pixel-tablet/](https://blog
 * En mode dock, c’est comme l’écran du Google Home App, et dès qu’on la décroche, on est en mode multi-utilisateur, chacun avec son profil
 
 
-### Pixel 7a
+#### Pixel 7a
 
 Article : [https://blog.google/products/pixel/pixel-7a-io-2023/](https://blog.google/products/pixel/pixel-7a-io-2023/)
 
@@ -70,7 +70,7 @@ Article : [https://blog.google/products/pixel/pixel-7a-io-2023/](https://blog.go
 * Magic Eraser pour effacer les trucs qu’on veut pas dans la photo, Magic Unblur pour rendre une photo floue plus nette, Real Tone pour rendre les peaux foncées plus naturelles
 
 
-## Android
+### Android
 
 Article quoi de neuf dans Android : [https://blog.google/products/android/android-updates-io-2023/](https://blog.google/products/android/android-updates-io-2023/)
 
@@ -86,7 +86,7 @@ Article quoi de neuf dans Android : [https://blog.google/products/android/androi
 * Waze disponible globalement sur le playstore dans toutes les voitures avec Android Auto
 
 
-## Google Maps
+### Google Maps
 
 Article : [https://blog.google/products/maps/google-maps-updates-io-2023/](https://blog.google/products/maps/google-maps-updates-io-2023/)
 
@@ -97,7 +97,7 @@ Article : [https://blog.google/products/maps/google-maps-updates-io-2023/](https
 * Possibilité pour les développeurs de s’intégrer et rajouter des augmentations 3D, des marqueurs
 
 
-## Google Photos
+### Google Photos
 
 Article Magic Editor : [https://blog.google/products/photos/google-photos-magic-editor-pixel-io-2023/](https://blog.google/products/photos/google-photos-magic-editor-pixel-io-2023/)
 
@@ -106,7 +106,7 @@ Article Magic Editor : [https://blog.google/products/photos/google-photos-magic-
 * Possible que ce soit limité aux téléphones Pixel au début
 
 
-## Projets expérimentaux
+### Projets expérimentaux
 
 
 * Project Starline (écran avec caméra 3D qui donne un rendu 3D de son interlocuteur comme s’il était en face de soi) a été amélioré pour prendre moins de place [https://blog.google/technology/research/project-starline-prototype/](https://blog.google/technology/research/project-starline-prototype/)
@@ -119,7 +119,7 @@ Article Magic Editor : [https://blog.google/products/photos/google-photos-magic-
 [https://developers.googleblog.com/2023/05/palm-api-and-makersuite-moving-into-public-preview.html](https://developers.googleblog.com/2023/05/palm-api-and-makersuite-moving-into-public-preview.html)
 
 
-## Search Labs
+### Search Labs
 
 Article : [https://blog.google/products/search/generative-ai-search/](https://blog.google/products/search/generative-ai-search/)
 
@@ -131,7 +131,7 @@ Article : [https://blog.google/products/search/generative-ai-search/](https://bl
 * Recherche à l’aide d’image, avec Google Lens : 12 milliards de recherches visuelles par mois
 
 
-## Palm et Bard
+### Palm et Bard
 
 * Annonce du modèle LLM Palm 2 utilisé dans Bard et dans Google Cloud [https://blog.google/technology/ai/google-palm-2-ai-large-language-model/](https://blog.google/technology/ai/google-palm-2-ai-large-language-model/)
 * PaLM 2 est en cours d’intégration dans 25 produits de Google
@@ -146,7 +146,7 @@ Article : [https://blog.google/products/search/generative-ai-search/](https://bl
 * Partenariat et intégration de Adobe Firefly dans Bard pour générer des images [https://blog.adobe.com/en/publish/2023/05/10/adobe-firefly-adobe-express-google-bard](https://blog.adobe.com/en/publish/2023/05/10/adobe-firefly-adobe-express-google-bard)
 
 
-## Duet AI pour Google Workspace
+### Duet AI pour Google Workspace
 
 Article : [https://workspace.google.com/blog/product-announcements/duet-ai](https://workspace.google.com/blog/product-announcements/duet-ai)
 
@@ -159,7 +159,7 @@ Article : [https://workspace.google.com/blog/product-announcements/duet-ai](http
 * Ces améliorations font parties de Workspace Labs auquel on peut s’inscrire dans la liste d’attente [https://workspace.google.com/labs-sign-up/](https://workspace.google.com/labs-sign-up/)
 
 
-## Google Cloud
+### Google Cloud
 
 Intégration de Generative AI partout [https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-launches-new-ai-models-opens-generative-ai-studio](https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-launches-new-ai-models-opens-generative-ai-studio)
 
@@ -178,7 +178,7 @@ Intégration de Generative AI partout [https://cloud.google.com/blog/products/ai
 * Quoi de neuf dans Firebase [https://firebase.blog/posts/2023/05/whats-new-at-google-io](https://firebase.blog/posts/2023/05/whats-new-at-google-io)
 
 
-## Web
+### Web
 
 Article : [https://developers.googleblog.com/2023/05/io23-developer-keynote-recap.html](https://developers.googleblog.com/2023/05/io23-developer-keynote-recap.html)
 
