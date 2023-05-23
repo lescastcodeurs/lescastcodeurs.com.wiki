@@ -38,7 +38,7 @@ Jeu en ligne I/O Flip créé avec Flutter, Dart, Firebase, et Cloud Run, et tous
 Des détails sur le design des nouveaux appareils : [https://blog.google/products/pixel/google-pixel-fold-tablet-7a-design/](https://blog.google/products/pixel/google-pixel-fold-tablet-7a-design/)
 
 
-##### Pixel Fold
+#### Pixel Fold
 
 Article : [https://blog.google/products/pixel/google-pixel-fold/](https://blog.google/products/pixel/google-pixel-fold/)
 
