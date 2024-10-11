@@ -1,7 +1,7 @@
 ---
 title: LCC 999 - 
 author: 'Emmanuel Bernard'
-team: 'Emmanuel Bernard, Guillaume Laforge, Vincent Massol, Antonio Goncalves, Arnaud Héritier, Audrey Neveu'
+team: 'Emmanuel Bernard, Guillaume Laforge, Vincent Massol, Antonio Goncalves, Arnaud Héritier, Audrey Neveu, Katia Aresti'
 layout: blog-post
 episode: 999
 mp3_length: 85017000
@@ -17,7 +17,7 @@ TODO: comment ajouter une news
 
     * bullet points autorisés si plusieurs liens sur là même news
 
-Enregistré le 1 septembre 2020
+Enregistré le 1 septembre 2024
 
 Téléchargement de l'épisode [LesCastCodeurs-Episode-999.mp3](https://traffic.libsyn.com/lescastcodeurs/LesCastCodeurs-Episode-999.mp3)
 
@@ -50,10 +50,9 @@ C’est important de plonger et de satisfaire votre curiosité
 
 ## Nous contacter
 
-Pour réagir à cet épisode, venez discuter sur le groupe Google <https://groups.google.com/group/lescastcodeurs>  
-  
+Pour réagir à cet épisode, venez discuter sur le groupe Google <https://groups.google.com/group/lescastcodeurs>
+
 Contactez-nous via twitter <https://twitter.com/lescastcodeurs>  
 [Faire un crowdcast ou une crowdquestion](https://lescastcodeurs.com/crowdcasting/)  
 Soutenez Les Cast Codeurs sur Patreon <https://www.patreon.com/LesCastCodeurs>  
-Tous les épisodes et toutes les infos sur <https://lescastcodeurs.com/>  
-<!-- vim: set spelllang=fr : -->
+Tous les épisodes et toutes les infos sur <https://lescastcodeurs.com/>
