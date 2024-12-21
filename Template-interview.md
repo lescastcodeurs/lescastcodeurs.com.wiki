@@ -4,6 +4,7 @@ author: 'Emmanuel Bernard'
 team: 'Emmanuel Bernard, Guillaume Laforge, Vincent Massol, Antonio Goncalves, Arnaud Héritier, Audrey Neveu, Katia Aresti'
 layout: blog-post
 episode: 999
+youtube:
 mp3_length: 85017000
 tweet: TODO
 # tweet size: 91-93 -> 99-101 #######################################################################
