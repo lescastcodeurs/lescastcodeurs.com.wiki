@@ -17,9 +17,10 @@ TODO: comment ajouter une news
 
     * bullet points autorisés si plusieurs liens sur là même news
 
-Enregistré le 1 septembre 2024
+Enregistré le 1 septembre 2025
 
 Téléchargement de l'épisode [LesCastCodeurs-Episode-999.mp3](https://traffic.libsyn.com/lescastcodeurs/LesCastCodeurs-Episode-999.mp3)
+ou en vidéo [sur YouTube](https://youtu.be/3RXAu0hHLbU).
 
 ## Interview
 
@@ -52,7 +53,7 @@ C’est important de plonger et de satisfaire votre curiosité
 
 Pour réagir à cet épisode, venez discuter sur le groupe Google <https://groups.google.com/group/lescastcodeurs>
 
-Contactez-nous via twitter <https://twitter.com/lescastcodeurs>  
+Contactez-nous via X/twitter <https://twitter.com/lescastcodeurs> ou Bluesky <https://bsky.app/profile/lescastcodeurs.com>  
 [Faire un crowdcast ou une crowdquestion](https://lescastcodeurs.com/crowdcasting/)  
 Soutenez Les Cast Codeurs sur Patreon <https://www.patreon.com/LesCastCodeurs>  
 Tous les épisodes et toutes les infos sur <https://lescastcodeurs.com/>
